@@ -37,9 +37,9 @@ export default function TextForm(props) {
 <div className="mb-3">
 <textarea className="form-control"value={text} onChange={handleOnChange} style={{backgroundColor: props.mode === 'dark' ? '#212529' : 'white', 
   color: props.mode === 'dark' ? 'white' : 'black' }}rows="8"/></div>
-<button disabled={text.length===0}className="btn btn-primary mx-1 my-1" onClick={handleUpClick}>Convert to Upper</button>
-   <button disabled={text.length===0}className="btn btn-primary mx-1 my-1" onClick={handleLoClick}>Convert to Lower</button>
-   <button disabled={text.length===0} className="btn btn-primary mx-1 my-1" onClick={handleCapClick}>clear</button>
+<button disabled={text.length===0}className="btn btn-danger mx-1 my-1" onClick={handleUpClick}>Convert to Upper</button>
+   <button disabled={text.length===0}className="btn btn-danger mx-1 my-1" onClick={handleLoClick}>Convert to Lower</button>
+   <button disabled={text.length===0} className="btn btn-danger mx-1 my-1" onClick={handleCapClick}>clear</button>
 
 
     </div>
@@ -53,3 +53,4 @@ export default function TextForm(props) {
     </>
   )
 }
+
